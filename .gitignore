@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+data.json
+data.json.bak*
+*.csv
+perf_sonuc.txt
+test_sonuc.txt
+git_kontrol.*
+github_yukle.bat
+github_log.txt
